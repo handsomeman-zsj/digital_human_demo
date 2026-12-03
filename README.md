@@ -1,4 +1,4 @@
-# LossStateBidirectionalPlugin
+新提出来的一个微调损失函数脚本，我把它命名为基于 Loss 状态感知的非对称双向梯度调节算法，简称LSA-BiGR
 
 > 基于 Epoch 平均 Loss 状态的三阶段、逐样本非对称双向梯度调节插件（PyTorch）。
 
